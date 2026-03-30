@@ -1,0 +1,25 @@
+{
+  "extends": "@total-typescript/tsconfig/bundler/no-dom/library",
+  "compilerOptions": {
+    // Environment setup & latest features
+    "lib": ["ESNext"],
+    "target": "ESNext",
+    "module": "Preserve",
+    "moduleDetection": "force",
+    "jsx": "react-jsx",
+    "allowJs": true,
+
+    // Bundler mode
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+
+    // Best practices
+    "noFallthroughCasesInSwitch": true, // Ensures you don't forget to break, return or throw from non-empty cases.
+    "noPropertyAccessFromIndexSignature": true, // Forces ['prop'] for dynamic keys
+    "exactOptionalPropertyTypes": true, // Distinguishes between 'missing' and 'undefined'
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  }
+}
